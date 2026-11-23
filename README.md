@@ -40,7 +40,7 @@ You can check the proposed destinations before choosing **Organize and monitor**
 
 ## Download
 
-Download **Dowlume 0.7.1** for your computer.
+Download **Dowlume** for your computer.
 
 | Platform | Download |
 | --- | --- |
