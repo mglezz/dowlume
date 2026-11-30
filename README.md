@@ -59,5 +59,3 @@ The macOS app uses an ad-hoc signature and is not notarized; Windows and Linux p
 - [What's next](docs/development/roadmap.md) — the direction of the project.
 - [Build and contribute](CONTRIBUTING.md) — work on the C# and Avalonia application.
 - [Engineering documentation](docs/README.md#engineering) — architecture, file operations, and validation.
-
-Dowlume is open source under the [MIT license](LICENSE).
